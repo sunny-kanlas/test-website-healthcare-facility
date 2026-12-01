@@ -1,0 +1,25 @@
+# Sanjeevani Family Clinic
+
+> Family medicine and paediatrics clinic in Kothrud, Pune, Maharashtra. General physician and child specialist consultations, vaccinations, health check-ups and lab sample collection. Open Monday to Saturday mornings and evenings, and Sunday mornings.
+
+Sanjeevani Family Clinic is a family medicine and paediatrics clinic on Karve Road, Kothrud, Pune, with in-house lab sample collection, vaccinations and health check-ups.
+
+- Address: Shop 4, Mayur Colony, Karve Road, Kothrud, Pune, Maharashtra 411038, India
+- Phone: +91 20 2543 7718
+- Timings: Mon–Sat 09:00–13:30 and 17:00–21:00; Sun 10:00–13:00
+- Consultation fee: ₹600 (general medicine), ₹700 (paediatrics)
+- Specialties: Family medicine, paediatrics, vaccinations, diabetes and blood pressure follow-up
+- Languages: Marathi, Hindi, English
+- Founded: 2012
+
+## Pages
+
+- [Home](https://sunny-kanlas.github.io/test-website-healthcare-facility/): Clinic overview, timings and patient FAQ
+- [About](https://sunny-kanlas.github.io/test-website-healthcare-facility/about.html): Clinic history, approach and hygiene
+- [Doctors](https://sunny-kanlas.github.io/test-website-healthcare-facility/doctors.html): Doctor profiles and qualifications
+- [General medicine](https://sunny-kanlas.github.io/test-website-healthcare-facility/treatments/general-medicine.html): General medicine services
+- [Child care](https://sunny-kanlas.github.io/test-website-healthcare-facility/treatments/paediatrics.html): Paediatric care and vaccinations
+- [Book](https://sunny-kanlas.github.io/test-website-healthcare-facility/book-appointment.html): Appointment booking form
+- [Fees](https://sunny-kanlas.github.io/test-website-healthcare-facility/insurance-pricing.html): Consultation fees, check-up packages and insurance
+- [Contact](https://sunny-kanlas.github.io/test-website-healthcare-facility/contact.html): Address, phone, map and timings
+- [Health tips](https://sunny-kanlas.github.io/test-website-healthcare-facility/blog.html): Health articles by our doctors
